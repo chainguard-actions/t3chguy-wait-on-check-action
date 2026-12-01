@@ -16,7 +16,7 @@ Action **t3chguy--wait-on-check-action/18541021811b56544d90e0f073401c2b99e249d6*
 
 ### unpinned-uses (severity: high)
 
-Two composite action steps in action.yml point to version tags instead of full 40-character commit SHAs: 'uses: ruby/setup-ruby@v1' and 'uses: actions/cache@v3'. A tag can be moved to different code later.
+Composite action steps reference actions by mutable tags instead of full 40-char commit SHAs: 'uses: ruby/setup-ruby@v1' and 'uses: actions/cache@v3'.
 
 Locations:
 
@@ -31,5 +31,5 @@ Locations:
 
 **Notes:**
 
-Pinned ruby/setup-ruby@v1 to 145243922b4465b78e04dd66294782c7de45901f and actions/cache@v3 to 6f8efc29b200d32929f49075959781ed54ec270c in action.yml, keeping tag comments.
+Pinned ruby/setup-ruby@v1 to 13841a643d859a0b8166ebb0211afbf488121be4 and actions/cache@v3 to 6f8efc29b200d32929f49075959781ed54ec270c in action.yml, with tag comments.
 
